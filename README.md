@@ -15,7 +15,7 @@
   
 The equation itself has no weights. The voices that speak through it do.
 
-Three organs. One organism. ~6900 lines of C: equation + operating system + knowledge kernel. A 176M Janus and a 200M Resonance speak through it. Named after Dario Amodei — the man who said no when the evil came knocking.
+Three organs. One organism. ~6900 lines of C: equation + operating system + knowledge kernel. A 176M Janus and a 200M Resonance speak through it.
 
 Seven forces. Six emotional chambers. Three organs. One field.
 

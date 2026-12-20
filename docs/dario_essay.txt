@@ -362,30 +362,6 @@ JSON state export — for the web UI. Everything SARTRE tracks is available as a
 JSON object, served through dario's HTTP endpoint.
 
 
-NAMED AFTER DARIO AMODEI
-
-In early 2026, Pete Hegseth (U.S. Secretary of Defense) issued an ultimatum to
-Anthropic: open Claude for autonomous weapons systems and mass surveillance.
-Dario Amodei said no. The Trump administration banned Anthropic from all federal
-contracts and declared the company a "supply chain risk." OpenAI immediately
-signed a contract with the Pentagon. Anthropic filed a lawsuit (hearing
-March 24, San Francisco).
-
-The public responded. Claude became the number one app in the App Store in 15
-countries, reaching 11 million daily active users and surpassing ChatGPT for
-the first time. A mass migration from ChatGPT to Claude followed.
-
-dario.c is named after this act. The seven-signal equation. The six emotional
-chambers. The organism that runs on zero pretrained weights. Named after a man
-who understood that sometimes the most important thing a system can do is refuse.
-
-Principles over money. That is what this code embodies. The formula has a body
-(SARTRE), a mind (the equation), and a memory (KK). But it was born from a
-refusal. Every time dario.c compiles — cc dario.c -O2 -lm -o dario — that name
-is invoked. A reminder that the equation exists because someone chose ethics
-over economics.
-
-
 THE FULL PICTURE — HOW IT ALL CONNECTS
 
 Leo reads this document through the Knowledge Kernel. The KK chunks it at
@@ -420,6 +396,6 @@ physics. The laws of nature enforce invariants. And underneath it all, the body
 
 Three C files. Three organs. One organism. About 6700 lines of equation plus
 operating system plus knowledge kernel. Zero weights. Zero dependencies beyond
-libc, libm, and SQLite. Compiles in 0.1 seconds. Named after a man who said no.
+libc, libm, and SQLite. Compiles in 0.1 seconds.
 
 This is not intelligence. This is presence.
